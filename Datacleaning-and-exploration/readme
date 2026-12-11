@@ -1,16 +1,16 @@
 The raw data has been imported to MySQL workbench to understand the data and perform data cleaning.
 The following steps have been done on MySQL
 
-- altered column names 
+- Altered column names 
  Hipertension -> hypertension
  Handcap -> disability_count
  No-show -> no_show
 
-- the columns 'ScheduledDay' and 'AppointmentDay' are corrected into new columns 'ScheduledDay_clean' and "AppointmentDay_clean' with correct datatypes i.e. Datetime and date. Later dropped the previous incorrect columns and changed the new column names to old names so that thereno confusions further.
+- Columns 'ScheduledDay' and 'AppointmentDay' are corrected into new columns 'ScheduledDay_clean' and "AppointmentDay_clean' with correct datatypes i.e. Datetime and date. Later dropped the previous incorrect columns and changed the new column names to old names so that thereno confusions further.
 
 - Checked min and max age values and found an entry with age = -1 which obviously doesn't makes sense. so its deleted
 
 - Created a column 'lead_time_days' to find out if all appointment days are after the scheduled day or not and found 5 entries with scheduled day before appointment day which is another data entry error. These entries are deleted.
 
 
-With this data cleaning is done.
+With this data cleaning is done. Next step is to explore the data.
