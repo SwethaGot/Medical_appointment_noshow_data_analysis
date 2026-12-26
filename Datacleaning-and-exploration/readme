@@ -18,14 +18,13 @@ With this data cleaning is done. Next step is to explore the data.
 
 ## Data exploration summary
 
-Measures the overall no-show rate.
-Compares no-show rates by:
-Appointment weekday
-Lead time: same-day, 1–3 days, 4–7 days, or 8+ days
-Age group
-SMS reception
-Neighborhoods with at least 100 appointments
-Uses window functions to calculate each patient’s prior appointments and prior no-shows.
-Creates v_appointment_risk, assigning New, Low, Medium, or High-Risk tiers using historical no-show behavior and lead time.
-Returns a sample of 50 high-risk appointments.
-The SQL includes reusable analytical queries and a risk view, but no stored query results or visualizations. The repository also cleaned incorrect column names and data types, removed the age -1 record, and removed negative lead-time records.
+- Measured the overall no-show rate.
+- Compared no-show rates by:
+   1. Appointment weekday
+   2. Lead time: same-day, 1–3 days, 4–7 days, or 8+ days
+   3. Age group
+   4. SMS reception
+   5. Neighborhoods with at least 100 appointments
+- Used window functions to calculate each patient’s prior appointments and prior no-shows.
+- Created v_appointment_risk, assigning New, Low, Medium, or High-Risk tiers using historical no-show behavior and lead time.
+- Returned a sample of 50 high-risk appointments.
